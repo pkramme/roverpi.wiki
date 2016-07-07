@@ -4,14 +4,14 @@ Activates or deactivates forward, backward, left and right pins. Also contains v
 
 ***
 ### Functions:
-- `forward_set`
-- `forward_status`
-- `backward_set`
-- `backward_status`
-- `left_set`
-- `left_status`
-- `right_set`
-- `right_status` 
+- _`int`_ `forward_set(int)` - Sets forward pin to High (1), Low (0) or switches it (2) | Returns 0
+- _`int`_ `forward_status(void)` - Returns forward pins status | Returns 0 if Low, 1 if High
+- _`int`_ `backward_set` - Sets backward pin to High (1), Low (0) or switches it (2) | Returns 0
+- _`int`_ `backward_status`
+- _`int`_ `left_set` - Sets left pin to High (1), Low (0) or switches it (2) | Returns 0
+- _`int`_ `left_status`
+- _`int`_ `right_set` - Sets right pin to High (1), Low (0) or switches it (2) | Returns 0
+- _`int`_ `right_status` 
 
 ### Variables:
 - `forward_state`
